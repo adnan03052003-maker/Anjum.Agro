@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anjum.Agro | Freshness, Honesty & Trust</title>
+
+<meta name="description" content="Anjum.Agro is a family-owned agricultural business in Thakurgaon, Bangladesh, committed to fresh eggs, dairy, meat and poultry with quality without compromise.">
+
+<style>
+/* ===== GENERAL SETTINGS ===== */
+
+:root {
+    --green: #174d32;
+    --dark: #103522;
+    --light-green: #eaf3e9;
+    --accent: #8dbb70;
+    --cream: #fbfaf4;
+    --text: #29372e;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #68756b;
+}
+
+/* ===== NAVIGATION ===== */
+
+header {
+    background: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+.navbar {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: var(--green);
+}
+
+.logo span {
+    color: #8aaf57;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #83a95f;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    background: none;
+    border: none;
+    color: var(--green);
+    cursor: pointer;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+    linear-gradient(rgba(12,45,27,0.76),
+                    rgba(12,45,27,0.65)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef")
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 720px;
+    padding: 80px 0;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.16);
+    padding: 7px 17px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #c5e5a6;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 600px;
+    margin-bottom: 30px;
+    color: #f0f4ed;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+    margin: 5px 8px 5px 0;
+}
+
+.btn-primary {
+    background: #a6c97b;
+    color: #153b25;
+}
+
+.btn-primary:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--green);
+}
+
+/* ===== ABOUT SECTION ===== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-text h2 {
+    font-size: 34px;
+    color: var(--green);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 17px;
+    color: #59665c;
+}
+
+/* ===== PRODUCTS SECTION ===== */
+
+.products {
+    background: var(--light-green);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 225px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 25px;
+}
+
+.product-info h3 {
+    color: var(--green);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #68756b;
+    font-size: 14px;
+}
+
+/* ===== MISSION AND VISION ===== */
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.mission-card {
+    padding: 35px;
+    background: white;
+    border-left: 5px solid var(--accent);
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.mission-card h3 {
+    color: var(--green);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* ===== CORE VALUES ===== */
+
+.values {
+    background: var(--green);
+    color: white;
+}
+
+.values .section-title h2 {
+    color: white;
+}
+
+.values .section-title p {
+    color: #d4e5d6;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.value-card {
+    text-align: center;
+    padding: 30px 20px;
+    background: rgba(255,255,255,0.09);
+    border-radius: 10px;
+}
+
+.value-card .icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.value-card h3 {
+    margin-bottom: 10px;
+    color: #d3e9b9;
+}
+
+/* ===== BRAND PROMISE ===== */
+
+.promise {
+    text-align: center;
+    background: #e8f0df;
+}
+
+.promise h2 {
+    color: var(--green);
+    font-size: clamp(28px, 5vw, 43px);
+    margin-bottom: 15px;
+}
+
+.promise p {
+    max-width: 650px;
+    margin: auto;
+    color: #59665c;
+}
+
+/* ===== CONTACT SECTION ===== */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info h3 {
+    color: var(--green);
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.contact-info p {
+    margin-bottom: 13px;
+}
+
+.contact-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.contact-box h3 {
+    color: var(--green);
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    margin-bottom: 20px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background: #103522;
+    color: white;
+    padding: 35px 0;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #c7d7ca;
+    margin-top: 8px;
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 5%;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        padding: 12px 0;
+    }
+
+    .about-grid,
+    .mission-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-grid,
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            Anjum<span>.Agro</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#mission">Our Vision</a></li>
+            <li><a href="#values">Our Values</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                FRESHNESS • HONESTY • TRUST
+            </div>
+
+            <h1>
+                Freshness You Deserve.
+                <span>Trust You Can Believe In.</span>
+            </h1>
+
+            <p>
+                Welcome to Anjum.Agro, a family-owned
+                agricultural business based in Thakurgaon,
+                Bangladesh. We believe quality food should
+                be accessible at reasonable prices.
+            </p>
+
+            <a href="#products" class="btn btn-primary">
+                Explore Our Products
+            </a>
+
+            <a href="#about" class="btn btn-outline">
+                Discover Our Story
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ABOUT US -->
+
+<section id="about">
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img
+            src="https://images.unsplash.com/photo-1500595046743-cd271d694d30"
+            alt="Agricultural farm landscape">
+        </div>
+
+        <div class="about-text">
+
+            <h2>Growing with Purpose</h2>
+
+            <p>
+                Anjum.Agro is built upon an existing
+                family-owned agricultural farm in
+                Thakurgaon, Bangladesh.
+            </p>
+
+            <p>
+                Our ambition is to expand our agricultural
+                foundation and develop a trusted business
+                focused on eggs, milk, dairy products,
+                meat and poultry.
+            </p>
+
+            <p>
+                We believe that fresh and quality food
+                should not be a luxury. Our goal is to
+                make trustworthy agricultural products
+                accessible at reasonable prices.
+            </p>
+
+            <a href="#mission" class="btn btn-primary">
+                Learn About Our Purpose
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Our Products</h2>
+            <p>
+                Our agricultural business focuses on
+                three major product categories.
+            </p>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img
+                src="https://images.unsplash.com/photo-1518569656558-1f25e69d93d7"
+                alt="Farm eggs">
+
+                <div class="product-info">
+                    <h3>Fresh Eggs</h3>
+                    <p>
+                        Eggs from our poultry-focused
+                        agricultural operations, with
+                        attention to freshness and quality.
+                    </p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img
+                src="https://images.unsplash.com/photo-1563636619-e9143da7973b"
+                alt="Fresh milk">
+
+                <div class="product-info">
+                    <h3>Milk & Dairy Products</h3>
+                    <p>
+                        Our dairy category focuses on
+                        fresh milk and quality dairy
+                        products with responsible handling.
+                    </p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img
+                src="https://images.unsplash.com/photo-1604503468506-a8da13d82791"
+                alt="Poultry food">
+
+                <div class="product-info">
+                    <h3>Meat & Poultry</h3>
+                    <p>
+                        Our business aims to supply
+                        quality meat and poultry products
+                        with attention to food safety.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- MISSION AND VISION -->
+
+<section id="mission">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Our Mission & Vision</h2>
+            <p>
+                The principles that guide our
+                business and future ambitions.
+            </p>
+        </div>
+
+        <div class="mission-grid">
+
+            <div class="mission-card">
+                <h3>Our Mission</h3>
+
+                <p>
+                    To provide fresh, safe and quality
+                    agricultural products at reasonable
+                    prices through responsible farming,
+                    honest business practices and a
+                    commitment to customer satisfaction.
+                </p>
+            </div>
+
+            <div class="mission-card">
+                <h3>Our Vision</h3>
+
+                <p>
+                    To transform our family-owned
+                    agricultural farm into a trusted
+                    and recognized agribusiness brand
+                    in Bangladesh, known for quality,
+                    integrity and customer trust.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CORE VALUES -->
+
+<section class="values" id="values">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Our Core Values</h2>
+            <p>
+                Three principles form the foundation
+                of everything we want to achieve.
+            </p>
+        </div>
+
+        <div class="values-grid">
+
+            <div class="value-card">
+                <div class="icon">🌱</div>
+                <h3>Freshness</h3>
+                <p>
+                    We prioritize freshness, proper
+                    handling and responsible production
+                    of agricultural products.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <div class="icon">🤝</div>
+                <h3>Honesty</h3>
+                <p>
+                    We believe in transparent pricing,
+                    honest communication and ethical
+                    business practices.
+                </p>
+            </div>
+
+            <div class="value-card">
+                <div class="icon">⭐</div>
+                <h3>Trust</h3>
+                <p>
+                    We aim to earn customer trust
+                    through consistent quality,
+                    responsibility and reliability.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- QUALITY PROMISE -->
+
+<section class="promise">
+
+    <div class="container">
+
+        <h2>Quality Without Compromise.</h2>
+
+        <p>
+            Market prices may change, and product costs
+            may sometimes increase. However, our
+            commitment to quality and food safety
+            will never change. We aim to offer
+            reasonable prices without sacrificing
+            the standards our customers deserve.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Get in Touch</h2>
+            <p>
+                We would love to hear from you.
+                Contact us for product enquiries
+                and business opportunities.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                <h3>Contact Anjum.Agro</h3>
+
+                <p>
+                    <strong>Business:</strong>
+                    Anjum.Agro
+                </p>
+
+                <p>
+                    <strong>Location:</strong>
+                    Thakurgaon, Bangladesh
+                </p>
+
+                <p>
+                    <strong>Business Category:</strong>
+                    Agriculture, Dairy and Poultry
+                </p>
+
+                <p>
+                    <strong>Products:</strong>
+                    Eggs, Milk, Dairy, Meat and Poultry
+                </p>
+
+            </div>
+
+            <div class="contact-box">
+
+                <h3>Interested in Our Products?</h3>
+
+                <p>
+                    Contact our business team for
+                    product availability, pricing
+                    and future business enquiries.
+                </p>
+
+                <a
+                href="mailto:YOUR-EMAIL@example.com"
+                class="btn btn-primary">
+                    Email Us
+                </a>
+
+                <p style="font-size:12px;color:#68756b;">
+                    Replace the email address in the
+                    website code with your real
+                    business email before publishing.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <h2>Anjum.Agro</h2>
+
+        <p>
+            Freshness You Deserve.
+            Trust You Can Believe In.
+        </p>
+
+        <p>
+            Quality Without Compromise.
+        </p>
+
+        <p>
+            © <span id="year"></span> Anjum.Agro.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Thakurgaon, Bangladesh
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    navLinks.classList.toggle("active");
+
+    const isOpen = navLinks.classList.contains("active");
+
+    menuBtn.setAttribute("aria-expanded", isOpen);
+
+    menuBtn.textContent = isOpen ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+
+        menuBtn.setAttribute("aria-expanded", "false");
+
+        menuBtn.textContent = "☰";
+
+    });
+
+});
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
